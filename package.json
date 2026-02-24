@@ -1,0 +1,1 @@
+{"name": "tip-cli", "version": "0.1.0", "description": "CLI for tip calculation", "bin": {"tip": "./tip.js"}, "main": "tip.js", "scripts": {"start": "node tip.js"}, "keywords": ["tip", "calculator", "cli"], "author": "OpenClaw 🦞", "license": "MIT"}
